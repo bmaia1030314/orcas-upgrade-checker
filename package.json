@@ -51,7 +51,7 @@
     "pako": "^2.1.0",
     "react": "19.2.4",
     "react-dom": "19.2.4",
-    "tar-stream": "^3.1.8"
+    "tar-stream": "^3.2.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
