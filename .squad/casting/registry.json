@@ -1,0 +1,53 @@
+{
+  "agents": {
+    "edison": {
+      "persistent_name": "Edison",
+      "universe": "Custom (The Misfits)",
+      "created_at": "2026-03-15T12:44:45Z",
+      "legacy_named": true,
+      "status": "active"
+    },
+    "einstein": {
+      "persistent_name": "Einstein",
+      "universe": "Custom (The Misfits)",
+      "created_at": "2026-03-15T12:44:45Z",
+      "legacy_named": true,
+      "status": "active"
+    },
+    "tesla": {
+      "persistent_name": "Tesla",
+      "universe": "Custom (The Misfits)",
+      "created_at": "2026-03-15T12:44:45Z",
+      "legacy_named": true,
+      "status": "active"
+    },
+    "turing": {
+      "persistent_name": "Turing",
+      "universe": "Custom (The Misfits)",
+      "created_at": "2026-03-15T12:44:45Z",
+      "legacy_named": true,
+      "status": "active"
+    },
+    "jobs": {
+      "persistent_name": "Jobs",
+      "universe": "Custom (The Misfits)",
+      "created_at": "2026-03-15T12:44:45Z",
+      "legacy_named": true,
+      "status": "active"
+    },
+    "gates": {
+      "persistent_name": "Gates",
+      "universe": "Custom (The Misfits)",
+      "created_at": "2026-03-15T12:44:45Z",
+      "legacy_named": true,
+      "status": "active"
+    },
+    "davinci": {
+      "persistent_name": "Da Vinci",
+      "universe": "Custom (The Misfits)",
+      "created_at": "2026-03-15T12:44:45Z",
+      "legacy_named": true,
+      "status": "active"
+    }
+  }
+}
