@@ -62,7 +62,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/tar-stream": "^3.1.4",
-    "eslint": "^9",
+    "eslint": "^10",
     "eslint-config-next": "16.2.0",
     "postcss": "^8.4.49",
     "tailwindcss": "^4",
